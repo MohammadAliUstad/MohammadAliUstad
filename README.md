@@ -128,7 +128,7 @@ Meals and mocktails from every kitchen in the world. A **cuisine of the day**, a
 
 <div align="center">
 
-<img src="assets/tech-stack-v3.svg" width="100%" alt="Kotlin, Android, Android Studio, Jetpack Compose, Material Design, Gradle, Ktor, SQLite, Firebase, Google Cloud, Gemini, Claude, ONNX, TypeScript, Node.js, Figma, Postman, Git, GitHub, Google Play"/>
+<img src="assets/tech-stack-v4.svg" width="100%" alt="Kotlin, Android, Android Studio, Jetpack Compose, Material Design, Gradle, Ktor, SQLite, Firebase, Google Cloud, Gemini, Claude, ONNX, TypeScript, Node.js, Figma, Postman, Git, GitHub, Google Play"/>
 
 </div>
 
